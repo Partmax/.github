@@ -12,14 +12,14 @@ There's also an Deliveries Native App written in the Flutter framework which use
 
 The catalog of parts is sourced from AutoInfo who are the leading industry catalog for parts to vehicles.
 
-Mechanics are provided with a line of credit via Spenda who also provide the payment gateway. Mechanic can also pay by credit card instead of a lines of credit.
+Mechanics are provided with a line of credit via PARTMAX Trade Finance using Archa.
 
 
 ## Documentation
 * Partmax Marketplace - [https://github.com/Partmax/monorepo]
+* Partmax Product Service - [https://github.com/Partmax/product-service]
+* Partmax Erp Service - [https://github.com/Partmax/erp--service]
 * Partmax Infrastructure - [https://github.com/Partmax/infrastructure]
-* Partmax Deliveries App - [https://github.com/Partmax/deliveries]
-* Spenda - [https://dev.sandbox.spenda.co]
 * AutoInfo - [http://test.autoinfo.com.au/API/AutoInfoGateway.asmx]
 
 
